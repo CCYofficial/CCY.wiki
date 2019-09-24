@@ -1,6 +1,6 @@
 Welcome to the CCY wiki!
 
-Here are our guides:
+GUIDES:
 
 [VPS Ubuntu 16.04 Masternode Setup Guide](https://github.com/CCYofficial/CCY/wiki/VPS-Ubuntu-16.04-Masternode-Setup-Guide)
 
@@ -8,3 +8,8 @@ Here are our guides:
 
 [Multi Masternodes on VPS Ubuntu 16.04 Setup Guide](https://github.com/CCYofficial/CCY/wiki/Multi-Masternodes-on-VPS-Ubuntu-16.04-Setup-Guide)
 
+SCRIPTS:
+
+[VPS Ubuntu 16.04 and 18.04 Masternode IPv4 Setup Script](https://github.com/CCYofficial/CCY/wiki/VPS-Ubuntu-16.04-and-18.04-Masternode-IPv4-Setup-Script)
+
+[VPS Ubuntu 16.04 and 18.04 Masternode IPv6 Setup Script](https://github.com/CCYofficial/CCY/wiki/VPS-Ubuntu-16.04-and-18.04-Masternode-IPv6-Setup-Script)
