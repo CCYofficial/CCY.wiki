@@ -10,6 +10,8 @@ GUIDES:
 
 [Multi Masternodes on VPS Ubuntu 16.04 Setup Guide](https://github.com/CCYofficial/CCY/wiki/Multi-Masternodes-on-VPS-Ubuntu-16.04-Setup-Guide)
 
+[Multi Masternodes on VPS Ubuntu 18.04 Setup Guide](https://github.com/CCYofficial/CCY/wiki/Multi-Masternodes-on-VPS-Ubuntu-18.04-Setup-Guide)
+
 SCRIPTS:
 
 [VPS Ubuntu 16.04 and 18.04 Masternode IPv4 Setup Script](https://github.com/CCYofficial/CCY/wiki/VPS-Ubuntu-16.04-and-18.04-Masternode-IPv4-Setup-Script)
