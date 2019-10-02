@@ -18,7 +18,7 @@ The basic reasoning for these requirements is that you get to keep your CCY in y
 **Configuration**
 
 1) Using the control wallet, enter the debug console (Tools > Debug console) and type the following command:
-`masternodenode genkey` (This will be the masternodenode’s privkey. We’ll use this later…)
+`masternode genkey` (This will be the masternode’s privkey. We’ll use this later…)
 
 2) Using the control wallet still, enter the following command: 
 
@@ -28,7 +28,7 @@ The basic reasoning for these requirements is that you get to keep your CCY in y
 – Be absolutely 100% sure that this is copied correctly. And then check it again. We cannot help you if you send 10000 CCY to an incorrect address.
 
 4) Still in the control wallet, enter the command into the console:
-`masternodenode outputs` (This gets the proof of transaction of sending 10000 CCY)
+`masternode outputs` (This gets the proof of transaction of sending 10000 CCY)
 
 5) Still on the main computer, open Masternode configuration file by Tools > Open Masternode Configuration File and add the following line to it:
 
