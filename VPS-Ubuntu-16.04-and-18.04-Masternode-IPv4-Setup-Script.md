@@ -6,9 +6,14 @@
 
 
 **Commands to operate Cryptocurrency node:**
+
 `cryptocurrency-cli getinfo` Returns an object containing various state info.
+
 `cryptocurrency-cli masternode status` Print masternode status.
+
 `cryptocurrency-cli stop` Stop node.
+
 `cryptocurrencyd` Start node.
+
 
 `ufw disable` Disable firewall - use it when you have different masternodes on same VPS.
