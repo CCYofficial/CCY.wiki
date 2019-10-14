@@ -1,6 +1,6 @@
 To run script: `wget https://raw.githubusercontent.com/CCYofficial/Multi-MN-Script-IPv6/master/multimn.sh && chmod 777 multimn.sh && ./multimn.sh`
 
-After script installation, use `source ~/.bashrc`.
+After script installation, use `source ~/.bashrc`
 
 
 Commands to operate masternodes:
