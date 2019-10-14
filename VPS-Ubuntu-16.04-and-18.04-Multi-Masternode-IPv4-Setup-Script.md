@@ -1,4 +1,4 @@
-To runs script: `wget https://raw.githubusercontent.com/CCYofficial/Multi-MN-Script-IPv4/master/multimn.sh && chmod 777 multimn.sh && ./multimn.sh`
+To run script: `wget https://raw.githubusercontent.com/CCYofficial/Multi-MN-Script-IPv4/master/multimn.sh && chmod 777 multimn.sh && ./multimn.sh`
 
 After script installation, use `source .bashrc`.
 
