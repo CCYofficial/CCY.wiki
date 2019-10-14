@@ -17,3 +17,7 @@ SCRIPTS:
 [VPS Ubuntu 16.04 and 18.04 Masternode IPv4 Setup Script](https://github.com/CCYofficial/CCY/wiki/VPS-Ubuntu-16.04-and-18.04-Masternode-IPv4-Setup-Script)
 
 [VPS Ubuntu 16.04 and 18.04 Masternode IPv6 Setup Script](https://github.com/CCYofficial/CCY/wiki/VPS-Ubuntu-16.04-and-18.04-Masternode-IPv6-Setup-Script)
+
+[VPS Ubuntu 16.04 and 18.04 Multi Masternode IPv4 Setup Script](https://github.com/CCYofficial/CCY/wiki/VPS-Ubuntu-16.04-and-18.04-Multi-Masternode-IPv4-Setup-Script)
+
+[VPS Ubuntu 16.04 and 18.04 Multi Masternode IPv6 Setup Script](https://github.com/CCYofficial/CCY/wiki/VPS-Ubuntu-16.04-and-18.04-Multi-Masternode-IPv6-Setup-Script)
