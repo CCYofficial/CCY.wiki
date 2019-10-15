@@ -21,4 +21,4 @@ MNALIAS_resync
 
 MNALIAS_reindex
 
-To resolve **Failed to get properties: No such interface ''** use command `systemctl daemon-reload`
+To resolve **Failed to get properties: No such interface ''** issue, use command `systemctl daemon-reload`
