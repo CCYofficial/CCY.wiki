@@ -21,4 +21,6 @@ MNALIAS_resync
 
 MNALIAS_reindex
 
+To list masternode aliases, run script again `./multimn.sh` and choose **"3 - List aliases"**
+
 To resolve **Failed to get properties: No such interface ''** issue, use command `systemctl daemon-reload`
