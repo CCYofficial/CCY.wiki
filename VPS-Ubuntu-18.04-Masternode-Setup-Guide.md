@@ -43,7 +43,7 @@ Substitute it with your own values and without the “<>”s
 
 6) Log in to your VPS console as root or sudo user and copy paste lines:
 
-    `cd ~ && sudo apt-get update && sudo apt-get install unzip nano && sudo add-apt-repository ppa:bitcoin/bitcoin -y && sudo apt-get update && sudo apt-get install -y build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev libdb4.8-dev libdb4.8++-dev libssl1.0-dev && wget https://github.com/CCYofficial/CCY/releases/download/1.1.0.0/cryptocurrency.ubuntu18.04.zip && unzip cryptocurrency.ubuntu18.04.zip && mkdir .cryptocurrency`
+    `cd ~ && sudo apt-get update && sudo apt-get install unzip nano && sudo add-apt-repository ppa:bitcoin/bitcoin -y && sudo apt-get update && sudo apt-get install -y build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev libdb4.8-dev libdb4.8++-dev libminiupnpc-dev && wget https://github.com/CCYofficial/CCY/releases/download/1.1.0.0/cryptocurrency.ubuntu18.04.zip && unzip cryptocurrency.ubuntu18.04.zip && mkdir .cryptocurrency`
 
  
 Configuration Cont.
