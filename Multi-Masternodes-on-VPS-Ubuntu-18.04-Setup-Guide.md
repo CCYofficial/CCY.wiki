@@ -6,8 +6,8 @@ You will need your server details for progressing through this guide.
 
 First the basic requirements:
 
-    1. 1000 CCY for each Masternode.
-    2. The main computer (Your everyday computer) – This will run the control wallet, hold your collaterals of 1000 CCY and can be turned on and off without affecting the Masternodes.
+    1. 5000 CCY for each Masternode.
+    2. The main computer (Your everyday computer) – This will run the control wallet, hold your collaterals of 5000 CCY and can be turned on and off without affecting the Masternodes.
     3. Server (VPS – The computer that will be on 24/7).
     4. A unique IP address for your VPS / Remote wallets.
     5. VPS server needs 200MB RAM memory for each Masternode.
@@ -26,7 +26,7 @@ The basic reasoning for these requirements is that you get to keep your coins in
 
 You can use same address for many Masternodes, but better create new address for each Masternode.
 
-3) Still in the control wallet, send 1000 CCY to the address you generated in step 2. Use coin control feature to send those coins, to avoid using previous 1000 coins. (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will auto-populate with the name you chose”, also make sure this is exactly 1000 CCY; No less, no more.)
+3) Still in the control wallet, send 5000 CCY to the address you generated in step 2. Use coin control feature to send those coins, to avoid using previous 5000 coins. (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will auto-populate with the name you chose”, also make sure this is exactly 5000 CCY; No less, no more.)
 
 4) Still in the control wallet, enter the command into the console:
 `masternode outputs` (This gets the proof of transaction of sending 1000 CCY)
