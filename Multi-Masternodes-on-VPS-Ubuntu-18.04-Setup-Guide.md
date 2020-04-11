@@ -50,7 +50,8 @@ Substitute it with your own values and without the “<>”s
 
     `cd ~ && sudo apt-get update && sudo apt-get install unzip nano && sudo add-apt-repository ppa:bitcoin/bitcoin -y && sudo apt-get update && sudo apt-get install -y build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev libdb4.8-dev libdb4.8++-dev libssl1.0-dev`
 
-    `wget https://github.com/CCYofficial/CCY/releases/download/1.2.1.0/cryptocurrency.ubuntu18.04.zip && unzip cryptocurrency.ubuntu18.04.zip && mkdir ccy1 && cp cryptocurrencyd ./ccy1 && cp cryptocurrency-cli ./ccy1 && cp cryptocurrency-tx ./ccy1`
+    `wget https://github.com/CCYofficial/CCY/releases/latest/download/cryptocurrency.ubuntu18.04.zip
+ && unzip cryptocurrency.ubuntu18.04.zip && mkdir ccy1 && cp cryptocurrencyd ./ccy1 && cp cryptocurrency-cli ./ccy1 && cp cryptocurrency-tx ./ccy1 && cd ccy1 && wget https://github.com/CCYofficial/CCY/releases/latest/download/cryptocurrency-bootstrap.zip && unzip cryptocurrency-bootstrap.zip && rm cryptocurrency-bootstrap.zip && cd`
 
  
 Configuration Cont.
