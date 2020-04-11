@@ -50,7 +50,7 @@ Substitute it with your own values and without the “<>”s
 
     `cd ~ && sudo apt-get update && sudo apt-get install unzip nano build-essential libtool bsdmainutils autotools-dev autoconf pkg-config automake python3 libssl-dev libgmp-dev libzmq3-dev libevent-dev libboost-all-dev software-properties-common -y && sudo add-apt-repository ppa:bitcoin/bitcoin -y && sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y`
 
-    `wget https://github.com/CCYofficial/CCY/releases/download/1.2.1.0/cryptocurrency.ubuntu16.04.zip && unzip cryptocurrency.ubuntu16.04.zip && mkdir ccy1 && cp cryptocurrencyd ./ccy1 && cp cryptocurrency-cli ./ccy1 && cp cryptocurrency-tx ./ccy1`
+    `wget https://github.com/CCYofficial/CCY/releases/latest/download/cryptocurrency.ubuntu16.04.zip && unzip cryptocurrency.ubuntu16.04.zip && mkdir ccy1 && cp cryptocurrencyd ./ccy1 && cp cryptocurrency-cli ./ccy1 && cp cryptocurrency-tx ./ccy1 && cd ccy1 && wget https://github.com/CCYofficial/CCY/releases/latest/download/cryptocurrency-bootstrap.zip && unzip cryptocurrency-bootstrap.zip && cd`
 
  
 Configuration Cont.
