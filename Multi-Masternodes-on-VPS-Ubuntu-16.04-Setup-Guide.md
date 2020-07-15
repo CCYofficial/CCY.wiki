@@ -67,13 +67,10 @@ Configuration Cont.
     rpcallowip=127.0.0.1
     server=1
     daemon=1
-    logtimestamps=1
     maxconnections=90
     masternode=1
     rpcport=10001
     masternodeprivkey=Result of Step 1
-    masternodeaddr=YOURVPSIP:5535
-    bind=YOURVPSIP
     listen=0
 
 Make sure to replace rpcuser, rpcpassword with your own. Change masternodeaddr and bind to your VPS IP.
