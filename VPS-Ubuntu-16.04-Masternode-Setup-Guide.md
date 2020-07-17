@@ -6,8 +6,8 @@ You will need your server details for progressing through this guide.
 
 First the basic requirements:
 
-    1. 5000 CCY
-    2. The main computer (Your everyday computer) – This will run the control wallet, hold your collateral 5000 CCY and can be turned on and off without affecting the Masternode.
+    1. 10000 CCY
+    2. The main computer (Your everyday computer) – This will run the control wallet, hold your collateral 10000 CCY and can be turned on and off without affecting the Masternode.
     3. Masternode Server (VPS – The computer that will be on 24/7)
     4. A unique IP address for your VPS / Remote wallet
 
@@ -24,11 +24,11 @@ The basic reasoning for these requirements is that you get to keep your CCY in y
 
 `getaccountaddress chooseAnyNameForYourMasternode`
 
-3) Still in the control wallet, send 5000 CCY to the address you generated in step 2 (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will auto-populate with the name you chose”, also make sure this is exactly 5000 CCY; No less, no more.)
-– Be absolutely 100% sure that this is copied correctly. And then check it again. We cannot help you if you send 5000 CCY to an incorrect address.
+3) Still in the control wallet, send 10000 CCY to the address you generated in step 2 (Be 100% sure that you entered the address correctly. You can verify this when you paste the address into the “Pay To:” field, the label will auto-populate with the name you chose”, also make sure this is exactly 10000 CCY; No less, no more.)
+– Be absolutely 100% sure that this is copied correctly. And then check it again. We cannot help you if you send 10000 CCY to an incorrect address.
 
 4) Still in the control wallet, enter the command into the console:
-`masternode outputs` (This gets the proof of transaction of sending 5000 CCY)
+`masternode outputs` (This gets the proof of transaction of sending 10000 CCY)
 
 5) Still on the main computer, open Masternode configuration file by Tools > Open Masternode Configuration File and add the following line to it:
 
