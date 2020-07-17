@@ -12,7 +12,7 @@ In the Console window enter `getaccountaddress MN` and copy the result.
 
 This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit 10000 CCY to create a masternode.
 
-Send 5000 CCY exactly to this address. No more, no less.
+Send 10000 CCY exactly to this address. No more, no less.
 
 In the Console Debug window enter `masternode genkey` - this is your MASTERNODE PRIVKEY.
 
@@ -45,7 +45,7 @@ Go to Tools -> Open Masternode Configuration File. Open the file in Notepad. The
 
 Restart wallet.
 
-Wait till 5000 CCY transaction has minimum 15 confirmations.
+Wait till 10000 CCY transaction has minimum 15 confirmations.
 
 Go to Masternodes tab, select masternode named MN and press Start.
 
