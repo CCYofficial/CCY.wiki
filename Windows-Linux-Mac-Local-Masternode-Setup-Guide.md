@@ -10,7 +10,7 @@ Go to Tools -> Debug Console.
 
 In the Console window enter `getaccountaddress MN` and copy the result.
 
-This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit 5000 CCY to create a masternode.
+This is your MASTERNODE DEPOSIT ADDRESS, where you will deposit 10000 CCY to create a masternode.
 
 Send 5000 CCY exactly to this address. No more, no less.
 
